@@ -1,6 +1,6 @@
 # Hi, I'm Abhyuday
 
-<a href="https://github.com/Legion-Corpse"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&vCenter=true&width=520&lines=Backend+and+platform+engineering;LLM+systems+in+production;GPU+and+systems+programming;CS+at+Manipal+Institute+of+Technology" alt="Backend and platform engineering, LLM systems in production, GPU and systems programming" /></a>
+<a href="https://github.com/Legion-Corpse"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&vCenter=true&width=520&lines=Backend+and+platform+engineering;LLM+systems+in+production;CS+at+Manipal+Institute+of+Technology" alt="Backend and platform engineering, LLM systems in production, GPU and systems programming" /></a>
 
 I'm a computer science student at Manipal Institute of Technology (B.Tech, 2024 to 2028). I like building backend systems and putting LLM features into production, and I spend a lot of my time on infrastructure, GPU code and measuring whether things actually work.
 
