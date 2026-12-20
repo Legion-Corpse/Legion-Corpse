@@ -24,14 +24,6 @@ I also use CUDA and OptiX for GPU work, Oracle and SQL for databases, and Argo C
 
 I'm the chairperson of IECSE Manipal, where I've run web development and ML workshops and a Kaggle competition for over 200 participants. I also placed second in Kernel CTF at TechTatva 2025.
 
-## Contribution activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Legion-Corpse/Legion-Corpse/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Legion-Corpse/Legion-Corpse/output/github-snake.svg" />
-  <img alt="Animation of a snake eating my contribution graph" src="https://raw.githubusercontent.com/Legion-Corpse/Legion-Corpse/output/github-snake.svg" />
-</picture>
-
 ## Contact
 
 - Email: abhyuday.gupta06@gmail.com
