@@ -23,7 +23,7 @@ I also use CUDA and OptiX for GPU work, Oracle and SQL for databases, and Argo C
 
 ## Outside of coursework
 
-I'm the chairperson of IECSE Manipal, where I've run web development and ML workshops and a Kaggle competition for over 200 participants. I also placed second in Kernel CTF at TechTatva 2025.
+I'm the chairperson of IECSE Manipal
 
 ## Contact
 
