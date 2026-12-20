@@ -21,11 +21,3 @@ This year I interned at YbrantWorks, where I built the AI chat assistant that ru
 
 I also use CUDA and OptiX for GPU work, Oracle and SQL for databases, and Argo CD, Sigstore, Kyverno and OpenTofu on the platform side, and Lambda, DynamoDB, CDK and Cedar on AWS.
 
-## Outside of coursework
-
-I'm the chairperson of IECSE Manipal
-
-## Contact
-
-- Email: abhyuday.gupta06@gmail.com
-- LinkedIn: [linkedin.com/in/abhyuday-gupta-86b204179](https://www.linkedin.com/in/abhyuday-gupta-86b204179)
